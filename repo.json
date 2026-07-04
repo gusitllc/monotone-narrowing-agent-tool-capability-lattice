@@ -1,0 +1,14 @@
+{
+  "name": "monotone-narrowing-agent-tool-capability-lattice",
+  "description": "A fail-closed capability lattice that only ever narrows an agent's toolset across three trust boundaries, exploiting the availability-vs-approval split at the agent-SDK query call.",
+  "topics": [
+    "defensive-publication",
+    "prior-art",
+    "agent-security",
+    "llm-agents",
+    "least-privilege",
+    "fail-closed"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}

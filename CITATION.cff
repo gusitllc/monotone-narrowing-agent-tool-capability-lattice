@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "Monotone-Narrowing Multi-Layer Tool-Capability Downgrade at the Agent-SDK Boundary"
+abstract: >-
+  This defensive publication discloses a mechanism for safely running a large-language-model agent on an untrusted invocation channel (for example, inbound email routed to an agent terminal) by enforcing a monotone-narrowing tool-capability lattice across three trust boundaries. An immutable frozen read-only floor is intersected with operator configuration so a misconfiguration can only remove capability, never add it; a mid-path assertion fails closed on an empty or forbidden toolset; and at the agent-SDK boundary the system distinguishes the auto-approve list from the real availability gate, simultaneously setting the availability gate, a defensive deny list, and a hard programmatic deny closure while coercing the permission mode off auto-accept. Boundary tests are pinned to the actual query-options object handed to the SDK, closing a class of defect in which a restriction expressed only on the approval channel leaves mutating tools live. The composed invariant guarantees that no single misconfiguration re-arms a mutating tool. Published as dated public prior art. Author: Gustavo Assuncao, PhD. Publisher: Gus IT LLC (Florida, USA). 2026-07-03. Published 2026-07-03 to establish dated public prior art.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+version: "1.0"
+date-released: "2026-07-03"
+license: AGPL-3.0-or-later
+keywords:
+  - agent runtime security
+  - capability downgrade
+  - fail-closed
+  - tool allowlisting
+  - availability-vs-approval
+  - monotone narrowing
+  - untrusted-channel invocation
+  - least privilege
+repository-code: "https://github.com/gusitllc/monotone-narrowing-agent-tool-capability-lattice"

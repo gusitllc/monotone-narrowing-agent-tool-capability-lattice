@@ -1,0 +1,27 @@
+{
+  "name": "monotone-narrowing-agent-tool-capability-lattice",
+  "version": "1.0.0",
+  "description": "Defensive-publication reference implementation: A fail-closed capability lattice that only ever narrows an agent's toolset across three trust boundaries, exploiting the availability-vs-approval split at the agent-SDK query call.",
+  "license": "AGPL-3.0-or-later",
+  "private": false,
+  "type": "module",
+  "author": "Gustavo Assuncao, PhD (Gus IT LLC)",
+  "homepage": "https://github.com/gusitllc/monotone-narrowing-agent-tool-capability-lattice",
+  "keywords": [
+    "agent runtime security",
+    "capability downgrade",
+    "fail-closed",
+    "tool allowlisting",
+    "availability-vs-approval",
+    "monotone narrowing",
+    "untrusted-channel invocation",
+    "least privilege"
+  ],
+  "scripts": {
+    "start": "node src/example.js",
+    "test": "node src/example.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
